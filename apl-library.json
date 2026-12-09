@@ -1,20 +1,20 @@
 {
-  "name": "patcher_trex",
-  "package": "patcher-trex",
-  "version": "1.0.0",
-  "title": "مكتبة patcher_trex — مكتبة patchtool للغة APL للغة APL",
-  "description": "مكتبة patchtool للغة APL. كلمات عربية للغة APL تلف حزمة patchtool.",
-  "entry": "patcher_trex_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "patcher-trex"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "patcher_trex"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-patcher_trex"
+ "name": "patcher_trex",
+ "package": "patcher-trex",
+ "version": "1.0.0",
+ "title": "مكتبة patcher_trex للغة APL",
+ "description": "مكتبة patchtool للغة APL. كلمات عربية للغة APL تلف حزمة patchtool.",
+ "entry": "patcher_trex_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "patcher-trex"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "patcher_trex"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-patcher_trex"
 }
