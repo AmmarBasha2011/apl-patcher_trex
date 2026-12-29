@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة patcher_trex للغة APL
 
 مكتبة patchtool للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `patchtool`.
